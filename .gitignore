@@ -1,0 +1,9 @@
+Manifest.toml
+data/SDD/
+data/*.zip
+reports/*.txt
+reports/*.log
+/Manifest.toml
+*.cov
+*.jl.cov
+*.jl.mem
